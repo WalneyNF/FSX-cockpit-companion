@@ -104,3 +104,12 @@ Below are links to the Microsoft documentation
 [Event IDs](https://docs.microsoft.com/en-us/previous-versions/microsoft-esp/cc526980(v=msdn.10))
 
 [Simulation Variables](https://docs.microsoft.com/en-us/previous-versions/microsoft-esp/cc526981(v=msdn.10))
+
+
+## WMK — integração experimental FSX / Cesium (pt-BR)
+
+- [Central de documentação](docs/wmk/index.html)
+- [Manual da ponte SimConnect](docs/wmk/manual-ponte.html)
+- [Manual da integração Olho de Deus](docs/wmk/manual-integracao.html)
+
+Teste inicial em 28/11/2026 confirmou telemetria e posicionamento estático do C172SP em SBRJ. A ponte WMK é independente do servidor original. Esta atualização publica a documentação, não os pacotes executáveis. GPL v3 e créditos originais preservados.
